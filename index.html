@@ -7,11 +7,12 @@
   未經著作權人書面授權，不得重製、改作、散布或修改本網頁之全部或一部分。
   臺羅拼寫依教育部《臺灣台語羅馬字拼音方案》；華語音檔以 Microsoft Edge 語音合成（zh-TW-HsiaoChenNeural，台灣華語）念例字產生，
   舞臺上的注音可點，連到教育部《重編國語辭典修訂本》以注音查詢；
-  公布後點「台語羅馬字」播放的台語音由陽明交大台語 TTS（女聲）產生（â、ê 以 Praat 重塑為標準第 5 調）。
+  公布後點「台語羅馬字」播放的台語音由陽明交大台語 TTS（女聲）產生（â、ê 以 Praat 重塑為標準第 5 調，ho 重塑為第 1 調；部分單字音取自教育部《臺灣台語常用詞辭典》）。
   公布後點「聲母」「韻母」卡播放的聲母、韻母音檔為詹宗龍老師自行錄製（與〈羅馬字拼音互動遊戲〉同一批）。
   臺語聲調依華語聲調對應（一聲→1、二聲→5、三聲→3、四聲→2），例字讀音以音檔實際音高（Praat 基頻分析）檢查，並經教師審聽修正；只公布近似度 100% 及教師審聽修正過的組合，其餘顯示「無近似音」。
   2026-12-03：全螢幕鈕只留圖示；QR code 圖示鈕併入頂欄全螢幕鈕右側（取消外框按鈕列）；頁尾只留版權宣告。
   2026-12-04：手機直式頂欄（標題＋四顆鈕）一列顯示；data.js／common.js 改用固定版本號可快取，加快載入。
+  2026-12-17：ㄛ 改對應臺羅 oo、ㄜ 改對應 o，與學思達講義標配表一致；兩韻合音列入題庫（v9）。
   簡報筆與鍵盤操作：▶ 聲母→韻母→聲調→答案→台語音→下一題／◀ 倒退｜空白 播放｜S 慢速｜Enter 依序公布｜A 全部公布｜R 隨機｜T 倒數｜Esc 清空
 -->
 <html lang="zh-Hant">
@@ -294,7 +295,7 @@ footer{flex:none;font-size:clamp(.6rem,1.4vmin,.75rem);color:#777;text-align:cen
 </main>
 <footer>© 2026 詹宗龍（臺中明道中學）</footer>
 
-<script src="data.js?v=927b30c34b"></script><script src="common.js?v=927b30c34b"></script>
+<script src="data.js?v=71a7b69da3"></script><script src="common.js?v=71a7b69da3"></script>
 <script>
 (function(){
 'use strict';
@@ -790,7 +791,7 @@ d.addEventListener('fullscreenchange',function(){if(!fsEl()&&fs){fs=false;f.hidd
 /* 下載鈕：先預覽（不進入全螢幕），再按「下載 PDF」。Chrome／Edge 電腦版開「另存新檔」並預設桌面，其他瀏覽器用一般下載。
    © 2026 詹宗龍（臺中明道中學） */
 (() => {
-  const DOCS = [{"tab": "學思達講義(小組)", "title": "學思達講義(小組)《聽華語拼台羅》", "img": ["handout-1.webp?v=372520be", "handout-2.webp?v=f7c62173", "handout-3.webp?v=a2533904", "handout-4.webp?v=7637a835", "handout-5.webp?v=e9911500"], "pdf": "handout.pdf?v=99d060f6", "name": "詹宗龍-聽華語拼台羅-學思達講義(小組).pdf", "wide": true}], LINKS = [];
+  const DOCS = [{"tab": "學思達講義(小組)", "title": "學思達講義(小組)《聽華語拼台羅》", "img": ["handout-1.webp?v=372520be", "handout-2.webp?v=f7c62173", "handout-3.webp?v=a2533904", "handout-4.webp?v=7637a835", "handout-5.webp?v=e9911500"], "pdf": "handout.pdf?v=a98ece54", "name": "詹宗龍-聽華語拼台羅-學思達講義(小組).pdf", "wide": true}], LINKS = [];
   const d = document, $ = id => d.getElementById(id);
   const ov = d.createElement('div');
   ov.id = 'thk'; ov.hidden = true; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', '下載');
